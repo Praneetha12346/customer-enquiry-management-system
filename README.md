@@ -46,23 +46,23 @@ The system uses Google Forms, Google Sheets, Make.com and Gmail to simplify enqu
 
 ### 1. Customer Enquiry Form
 
-![Customer Enquiry Form](screenshots/01-customer-enquiry-form.png)
+![Customer Enquiry Form](Customer%20Enquiry%20Form.png)
 
 ### 2. Customer Enquiry Data – Google Sheets
 
-![Customer Enquiry Data](screenshots/02-customer-enquiry-data.png)
+![Customer Enquiry Data – Google Sheets](Customer%20Enquiry%20Data%20%E2%80%94%20Google%20Sheets.png)
 
 ### 3. Make.com Automation Workflow
 
-![Make.com Workflow](screenshots/03-make-workflow.png)
+![Customer Enquiry Workflow](Customer%20Enquiry%20Workflow.png)
 
 ### 4. Automated Customer Confirmation Email
 
-![Customer Confirmation Email](screenshots/04-customer-confirmation-email.png)
+![Customer Confirmation Email](Customer%20Confirmation%20Email.png)
 
 ### 5. Internal Urgent Enquiry Notification
 
-![Internal Urgent Notification](screenshots/05-internal-urgent-notification.png)
+![Internal Urgent Notification](Internal%20Urgent%20Notification.png)
 
 ## Project Outcome
 
